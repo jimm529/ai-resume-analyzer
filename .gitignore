@@ -1,0 +1,15 @@
+# Backend
+Backend/node_modules/
+Backend/.env
+
+# Frontend
+Frontend/node_modules/
+Frontend/.env
+
+# Build files
+dist/
+build/
+
+# OS / Editor
+.vscode/
+.DS_Store
